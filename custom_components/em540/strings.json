@@ -1,0 +1,40 @@
+{
+  "config": {
+    "step": {
+      "user": {
+        "title": "Carlo Gavazzi EM540",
+        "description": "Connect to your EM540 energy meter via Modbus TCP.",
+        "data": {
+          "name": "Name",
+          "host": "Host or IP",
+          "port": "Modbus TCP port",
+          "slave": "Modbus slave / unit ID",
+          "scan_interval": "Polling interval (seconds)",
+          "reduced": "Reduced sensor set"
+        },
+        "data_description": {
+          "reduced": "If enabled, only essential sensors are exposed (currents, active power, frequency, energy totals, run hours, tariff, firmware). Disable for the complete set including voltages, apparent/reactive power, power factor, exported energy, and high-resolution Wh totals."
+        }
+      }
+    },
+    "error": {
+      "cannot_connect": "Cannot connect to the meter. Check host, port, and that Modbus TCP is enabled.",
+      "no_response": "Connected, but no response when reading the firmware register. Check the slave/unit ID.",
+      "unknown": "Unexpected error. Check Home Assistant logs."
+    },
+    "abort": {
+      "already_configured": "This meter is already configured."
+    }
+  },
+  "options": {
+    "step": {
+      "init": {
+        "title": "Carlo Gavazzi EM540",
+        "data": {
+          "scan_interval": "Polling interval (seconds)",
+          "reduced": "Reduced sensor set"
+        }
+      }
+    }
+  }
+}
