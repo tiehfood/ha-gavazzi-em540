@@ -1,20 +1,20 @@
 <p align="center">
-  <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=tiehfood&repository=ha-em540&category=integration">
+  <a href="https://my.home-assistant.io/redirect/hacs_repository/?owner=tiehfood&repository=ha-gavazzi-em540&category=integration">
     <img alt="Open in HACS" src="https://my.home-assistant.io/badges/hacs_repository.svg"/>
   </a>
 </p>
 <p align="center">
-  <a href="https://github.com/tiehfood/ha-em540/releases/latest">
-    <img alt="Latest release" src="https://img.shields.io/github/v/release/tiehfood/ha-em540?label=release"/>
+  <a href="https://github.com/tiehfood/ha-gavazzi-em540/releases/latest">
+    <img alt="Latest release" src="https://img.shields.io/github/v/release/tiehfood/ha-gavazzi-em540?label=release"/>
   </a>
   <a href="https://www.home-assistant.io">
     <img alt="HA 2024.1+" src="https://img.shields.io/badge/HA-2024.1%2B-blue.svg"/>
   </a>
-  <a href="https://github.com/tiehfood/ha-em540/actions/workflows/validate.yml">
-    <img alt="Validate" src="https://github.com/tiehfood/ha-em540/actions/workflows/validate.yml/badge.svg"/>
+  <a href="https://github.com/tiehfood/ha-gavazzi-em540/actions/workflows/validate.yml">
+    <img alt="Validate" src="https://github.com/tiehfood/ha-gavazzi-em540/actions/workflows/validate.yml/badge.svg"/>
   </a>
   <a href="LICENSE">
-    <img alt="License" src="https://img.shields.io/github/license/tiehfood/ha-em540.svg"/>
+    <img alt="License" src="https://img.shields.io/github/license/tiehfood/ha-gavazzi-em540.svg"/>
   </a>
   <a href="https://www.buymeacoffee.com/tiehfood">
     <img alt="Buy Me A Coffee" src="https://raw.githubusercontent.com/pachadotdev/buymeacoffee-badges/main/bmc-orange.svg"/>
@@ -48,9 +48,9 @@ The complete register map and scaling lives in [`custom_components/em540/const.p
 
 ### HACS
 
-[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=tiehfood&repository=ha-em540&category=integration)
+[![Open in HACS](https://my.home-assistant.io/badges/hacs_repository.svg)](https://my.home-assistant.io/redirect/hacs_repository/?owner=tiehfood&repository=ha-gavazzi-em540&category=integration)
 
-Or manually: HACS → ⋮ → Custom repositories → add `https://github.com/tiehfood/ha-em540` as **Integration** → install → restart Home Assistant.
+Or manually: HACS → ⋮ → Custom repositories → add `https://github.com/tiehfood/ha-gavazzi-em540` as **Integration** → install → restart Home Assistant.
 
 ### Manual
 

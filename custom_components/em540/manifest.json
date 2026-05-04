@@ -3,10 +3,10 @@
   "name": "Carlo Gavazzi EM540",
   "codeowners": ["@tiehfood"],
   "config_flow": true,
-  "documentation": "https://github.com/tiehfood/ha-em540",
+  "documentation": "https://github.com/tiehfood/ha-gavazzi-em540",
   "integration_type": "device",
   "iot_class": "local_polling",
-  "issue_tracker": "https://github.com/tiehfood/ha-em540/issues",
+  "issue_tracker": "https://github.com/tiehfood/ha-gavazzi-em540/issues",
   "requirements": ["pymodbus>=3.6.0"],
-  "version": "0.1.0"
+  "version": "1.0.0"
 }
